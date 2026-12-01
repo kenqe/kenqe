@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/stack-strip.svg?v=2311d332" width="100%" alt="My stack: Python, C, C++, R, JavaScript, PyTorch, TensorFlow, Git, Neovim, Arch Linux" />
+<img src="assets/stack-strip.svg?v=2fcb693d" width="100%" alt="My stack: Python, C, C++, R, JavaScript, PyTorch, TensorFlow, Git, Neovim, Arch Linux" />
 </p>
 <p align="center">
 <img src="assets/loss-valley.svg?v=0e6f1e75" width="49%" alt="Gradient descent, momentum and Adam on an ill-conditioned quadratic loss" /> <img src="assets/boundary-morph.svg?v=7587b900" width="49%" alt="Decision boundary of a 2-16-1 tanh network learning two moons" />
